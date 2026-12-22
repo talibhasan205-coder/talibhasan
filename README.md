@@ -10,7 +10,7 @@ Open `index.html` in a browser, or use any static file preview. The site also wo
 
 - Replace `assets/profile.jpg` with your own portrait. Keep the filename, or update the image path in `index.html`. The current design shows a neutral placeholder until the image is added.
 - Edit your name, introduction, interests, projects, learning timeline and goals in `index.html`.
-- Update the contact section in `index.html`: replace the email placeholder, and change the four social platform homepage links to your own profile/contact URLs.
+- Update the contact section in `index.html`: change the email address and WhatsApp link/number if needed, and replace the GitHub, LinkedIn and Instagram platform links with your own profile URLs.
 - Replace the example project descriptions and technologies with your finished work. The project buttons are intentionally disabled until you add working project URLs.
 - Edit colors, spacing and responsive styles in `style.css`.
 - Edit the mobile navigation, image fallback, scroll reveals and demo form notice in `script.js`.
